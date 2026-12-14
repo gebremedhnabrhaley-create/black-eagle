@@ -1,1 +1,4 @@
-# black-eagle
+# ADMAS PHARMA DESK PWA prototype
+Upload the files in this folder (not the ZIP) to the root of your GitHub repository. Then open Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save. When GitHub Pages provides an HTTPS address, open it in Android Chrome and use ⋮ → Install app / Add to Home screen.
+
+Important: this is an early demonstration only. It stores data in browser local storage on one device, has no login or roles, no private server database, no synchronization, no audit trail and no secure backups. Do not use for real inventory, customer or financial records until a secure backend and testing are completed. Verify invoice fields and print layout before business use.
